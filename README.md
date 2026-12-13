@@ -1,10 +1,13 @@
-- 👋 Hi, I’m @LeoManeein
-- 👀 I’m interested in Software Development
-- 🌱 I’m currently learning courses in Computer Science at UGA
-- 💞️ I’m looking to collaborate on future projects that sound interesting
-- 📫 How to reach me: lmaneein1@gmail.com
+# Hi, I’m Leo Maneein
 
-<!---
-LeoManeein/LeoManeein is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I’m a software engineer on AT&T’s GenAI team, where I build
+production AI agents and API integrations for field technicians.
+I’m also pursuing an M.S. in Computer Science at Georgia Tech,
+with a specialization in machine learning.
+
+- [UGA GeoGuessr](https://github.com/LeoManeein/UGA-Geoguessr) —
+  A team-built campus guessing game using React, TypeScript, and Express.
+- [SellRaze Blog](https://www.sellraze.com/blog) —
+  A public example of my full-stack work with Next.js and Ghost CMS.
+- **Project Cassandra** — A personal paper-trading platform with
+  real-time market data, a React dashboard, and portfolio risk controls.
